@@ -1,0 +1,12 @@
+# Claude Code 작업 지침 (개인용)
+CLAUDE.md
+.claude/
+
+# 에디터·OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Node (도구용, 현재 의존성 없음)
+node_modules/

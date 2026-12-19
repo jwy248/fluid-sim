@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>Stable Fluids 2D</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 24px;
+      box-sizing: border-box;
+      background: #111;
+      color: #ddd;
+      font: 14px system-ui, sans-serif;
+    }
+    #view {
+      width: min(80vmin, 640px);
+      height: min(80vmin, 640px);
+      background: #000;
+      cursor: crosshair;
+      touch-action: none; /* 터치 드래그 시 스크롤 방지 */
+    }
+    #panel { width: 260px; display: flex; flex-direction: column; gap: 14px; }
+    .row { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; }
+    .row input { grid-column: 1 / -1; width: 100%; }
+    .row output { font-variant-numeric: tabular-nums; color: #8cf; }
+    button { padding: 8px; font: inherit; cursor: pointer; }
+    .hint { color: #888; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <canvas id="view" width="640" height="640"></canvas>
+  <div id="panel">
+    <div class="hint">왼쪽 드래그: 염료와 힘 (모드 버튼으로 벽 모드 전환)<br>오른쪽 드래그: 벽 그리기 (벽 위에서 시작하면 지우기)</div>
+  </div>
+
+  <script src="js/grid.js"></script>
+  <script src="js/solver.js"></script>
+  <script src="js/advect.js"></script>
+  <script src="js/fluid.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
