@@ -2,6 +2,8 @@
 
 Jos Stam의 Stable Fluids를 브라우저에서 돌리는 2D 유체 시뮬레이션. `index.html`을 브라우저로 열면 된다.
 
+**데모:** https://jwy248.github.io/fluid-sim/
+
 ## 측정 (bench)
 
 풍동 + 원기둥 600스텝으로 semi-Lagrangian과 MacCormack advect를 비교한다 (Node.js 필요).
